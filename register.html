@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="register-box">
+
+<h2>Create Account</h2>
+
+<form onsubmit="registerUser(event)">
+
+<input type="text" id="username" placeholder="Enter Name" required>
+
+<input type="email" id="useremail" placeholder="Enter Email" required>
+
+<input type="password" id="password" placeholder="Enter Password" required>
+
+<input type="text" id="phone" placeholder="Phone Number" required>
+
+
+<button type="submit">
+Register
+</button>
+
+</form>
+
+</div>
+
+
+<script>
+
+function registerUser(event){
+
+    event.preventDefault();
+
+    let name=document.getElementById("username").value;
+
+    localStorage.setItem("username",name);
+
+    alert("Registration Successful!");
+
+    window.location.href="index.html";
+
+}
+
+</script>
+
+
+</body>
+</html>

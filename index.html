@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEasy - Online Store</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+
+<!-- Navigation -->
+
+<nav>
+
+    <div class="logo">
+        ShopEasy
+    </div>
+
+
+    <div class="nav-links">
+
+        <a href="#">Home</a>
+        <a href="register.html">Register</a>
+        <a href="#cart">Cart 🛒</a>
+
+    </div>
+
+
+</nav>
+
+
+
+<!-- Hero Section -->
+
+
+<section class="hero">
+
+<h1>
+    Welcome to ShopEasy
+</h1>
+
+<p>
+    Quality products at affordable prices
+</p>
+
+
+<button>
+Shop Now
+</button>
+
+
+</section>
+
+
+
+
+<!-- Products Section -->
+
+
+<section class="products-section">
+
+
+<h2>
+Featured Products
+</h2>
+
+
+
+<div class="products">
+
+
+
+<div class="card">
+
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt20-kX7E-nAM9m7wT_WOx7J8yegW2X0B8dabd5iVMOw&s=10">
+
+
+<h3>
+Classic T-Shirt
+</h3>
+
+
+<p>
+₹500
+</p>
+
+
+<button onclick="addToCart('T-Shirt',500)">
+Add To Cart
+</button>
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+
+<img src="https://t4.ftcdn.net/jpg/04/79/11/23/360_F_479112366_dku6Ufwd9OVnRB3AZxonMgRzuZYeTTYY.jpg">
+
+
+<h3>
+Running Shoes
+</h3>
+
+
+<p>
+₹1200
+</p>
+
+
+<button onclick="addToCart('Shoes',1200)">
+Add To Cart
+</button>
+
+
+</div>
+
+
+
+
+
+
+<div class="card">
+
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr4LSddnzZV4EFqPBIwq1nW0hhzXPatb9d8-UQiG0e7w&s=10">
+
+
+<h3>
+Smart Watch
+</h3>
+
+
+<p>
+₹800
+</p>
+
+
+<button onclick="addToCart('Watch',800)">
+Add To Cart
+</button>
+
+
+</div>
+
+<div class="card">
+
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkXoyx1ZzfO9Aq7yRnnUZw3hnAoT9zMl8xkZbVCRc_CA&s=10">
+
+
+<h3>
+Classic Belt
+</h3>
+
+
+<p>
+₹5000
+</p>
+
+
+<button onclick="addToCart('Belt',5000)">
+Add To Cart
+</button>
+
+
+</div>
+
+<div class="card">
+
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyWwd7k1lnADSptLlgTR8N1JvPRBuQH_nfEaV5eMFXvQ&s=10">
+
+
+<h3>
+Cooling glass
+</h3>
+
+
+<p>
+₹500
+</p>
+
+
+<button onclick="addToCart('Cooling glass',500)">
+Add To Cart
+</button>
+
+
+</div>
+
+
+<div class="card">
+
+
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRGx9nx3LBzYKeYkpcAnJPBCkQyU6N3wVxMa_74m1bLBsCPCkCSunnK22fJ0LKFt3Q8q3nE6dpesrYrJipr7Airun6UMW15cpoFp2cLHIghdvjw3rxZ6sNTS0VVRCwt9yxHiCTmrwQ&usqp=CAc">
+
+
+<h3>
+Blazer
+</h3>
+
+
+<p>
+₹5000
+</p>
+
+
+<button onclick="addToCart('Blazer',5000)">
+Add To Cart
+</button>
+
+
+</div>
+<div class="card">
+
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQMeDFigC7Y7wMg57T2qVUGIbL08VRM-rt1BVzADVMhg&s=10">
+
+
+<h3>
+Tie
+</h3>
+
+
+<p>
+₹510
+</p>
+
+
+<button onclick="addToCart('Tie',510)">
+Add To Cart
+</button>
+
+
+</div>
+
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+<!-- Cart -->
+
+
+<section class="cart-section" id="cart">
+
+
+<h2>
+Shopping Cart
+</h2>
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>Product</th>
+
+<th>Price</th>
+
+<th>Action</th>
+
+</tr>
+
+
+</thead>
+
+
+<tbody id="cart">
+
+
+</tbody>
+
+
+</table>
+
+
+
+<h3>
+Total: ₹<span id="total">0</span>
+</h3>
+
+
+
+<button class="checkout" onclick="buyNow()">
+Checkout
+</button>
+
+
+</section>
+
+
+
+
+<footer>
+
+<p>
+© 2026 ShopEasy | All Rights Reserved
+</p>
+
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
